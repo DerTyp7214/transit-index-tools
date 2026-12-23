@@ -1,0 +1,17 @@
+{
+  "layers": {
+    "trees": { "minzoom": 12, "maxzoom": 14 },
+    "rails": { "minzoom": 12, "maxzoom": 14 },
+    "areas": { "minzoom": 12, "maxzoom": 14 }
+  },
+  "settings": {
+    "minzoom": 12,
+    "maxzoom": 14,
+    "basezoom": 14,
+    "include_ids": true,
+    "name": "check",
+    "version": "1",
+    "description": "check",
+    "compress": "gzip"
+  }
+}

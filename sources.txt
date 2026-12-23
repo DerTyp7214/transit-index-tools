@@ -1,0 +1,24 @@
+# Every part that goes into the programs: name, version, used by (osmium, tilemaker, or both), SHA-256, address.
+# This is the only place where versions are set. After a change, run scripts/fetch-sources.sh.
+#
+# Where the checksums come from:
+# - boost, zlib, expat, lz4: the digests GitHub shows beside the projects' release files
+# - lua: https://www.lua.org/ftp/
+# - sqlite: the project publishes SHA3-256; the file matched it (21ba7950...7a27), the SHA-256 was taken from that file
+# - the others: no published checksum was used; the SHA-256 is that of the file as downloaded on 2026-12-23
+
+osmium-tool  1.19.1  osmium     e629d2f3e500ffa5df6f1b1689161ab3dea3a82f66beec2b453a74b8d782f949  https://github.com/osmcode/osmium-tool/archive/refs/tags/v1.19.1.tar.gz
+libosmium    2.23.1  osmium     eb47d8163396c73870dbf27819dcadda0c56f0191935c4f8659d1e61b261552f  https://github.com/osmcode/libosmium/archive/refs/tags/v2.23.1.tar.gz
+protozero    1.8.2   osmium     68d1df951b4d8397355c8fc9ffed40d9c06282a877fe847403feac6edcee3ef1  https://github.com/mapbox/protozero/archive/refs/tags/v1.8.2.tar.gz
+json         3.12.0  osmium     42f6e95cad6ec532fd372391373363b62a14af6d771056dbfc86160e6dfff7aa  https://github.com/nlohmann/json/releases/download/v3.12.0/json.tar.xz
+zlib         1.4     osmium     4f11c512053d7bab8d9e9b89bde3575add3e4c50a383b42ef6cb837035fc5a7c  https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.xz
+bzip2        1.0.8   osmium     ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269  https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz
+expat        2.11.0  osmium     61e7614b602201c28a189dafee78f5bceaee192bbde46a930752ff09cf5542fa  https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.xz
+lz4          1.11.1  osmium     683fed08a844ad012196381e40badf80c0bbe4962959761416d41c9e67d77ec7  https://github.com/lz4/lz4/releases/download/v1.11.1/lz4-1.11.1.tar.gz
+tilemaker    3.2.0   tilemaker  7f8a49412e6e0fbe8d9230ccf8ec8a9be442c9d765d4bd6a63465ca82c087f75  https://github.com/systemed/tilemaker/archive/refs/tags/v3.2.0.tar.gz
+lua          5.4.9   tilemaker  2335b6c582a52654f94612bf10d2f4672805d05329aa6568b1d8cd9e5c6fb8e6  https://www.lua.org/ftp/lua-5.4.9.tar.gz
+shapelib     1.6.3   tilemaker  3f9cb7526332144ccc83bb56ead6cd3a6765761a611481901a431458a1899dec  https://github.com/OSGeo/shapelib/archive/refs/tags/v1.6.3.tar.gz
+# RapidJSON has had no release since 1.1.0 (2016), which current compilers refuse; this is a commit of its main branch
+rapidjson    24b5e7a8b27f42fa16b96fc70aade9106cf7102f  tilemaker  2d2601a82d2d3b7e143a3c8d43ef616671391034bc46891a9816b79cf2d3e7a8  https://github.com/Tencent/rapidjson/archive/24b5e7a8b27f42fa16b96fc70aade9106cf7102f.tar.gz
+sqlite       3.55.0  tilemaker  1d9c4569215c99f8e8e1c4a8aa405a89105de45bb1ce010a6bfba9dfa74049e8  https://sqlite.org/2026/sqlite-autoconf-3550000.tar.gz
+boost        1.93.0  both       1baff5ff15cf3a36b09711761b2487bab4ad8a32b752419e60ea0c99ee04320f  https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-b2-nodocs.tar.xz

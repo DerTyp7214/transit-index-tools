@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made up by hand for the check of the programs; nothing here is from OpenStreetMap. -->
+<osm version="0.6" generator="hand">
+  <bounds minlat="0.0000" minlon="0.0000" maxlat="0.0200" maxlon="0.0200"/>
+  <node id="1" version="1" lat="0.0010" lon="0.0010"/>
+  <node id="2" version="1" lat="0.0010" lon="0.0050"/>
+  <node id="3" version="1" lat="0.0050" lon="0.0050"/>
+  <node id="4" version="1" lat="0.0050" lon="0.0010"/>
+  <node id="5" version="1" lat="0.0030" lon="0.0030">
+    <tag k="natural" v="tree"/>
+    <tag k="name" v="Näher"/>
+  </node>
+  <node id="6" version="1" lat="0.0150" lon="0.0150">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="7" version="1" lat="0.0035" lon="0.0020">
+    <tag k="amenity" v="bench"/>
+  </node>
+  <way id="10" version="1">
+    <nd ref="1"/>
+    <nd ref="2"/>
+    <nd ref="3"/>
+    <tag k="railway" v="rail"/>
+  </way>
+  <way id="11" version="1">
+    <nd ref="1"/>
+    <nd ref="2"/>
+    <nd ref="3"/>
+    <nd ref="4"/>
+    <nd ref="1"/>
+    <tag k="building" v="yes"/>
+  </way>
+</osm>
