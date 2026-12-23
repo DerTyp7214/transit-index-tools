@@ -62,6 +62,7 @@ unpack() {
 }
 
 # cmake_build PART FOLDER-WITH-CMAKELISTS [options]
+# The library folder needs its type: without one, CMake makes it a path in the current folder.
 # Git is switched off: both programs would otherwise put the state of a repository around them into their version.
 cmake_build() {
   local name=$1 dir=$2
@@ -70,7 +71,7 @@ cmake_build() {
     -DCMAKE_BUILD_TYPE=Release \
     -DCMAKE_PREFIX_PATH="$prefix" \
     -DCMAKE_INSTALL_PREFIX="$prefix" \
-    -DCMAKE_INSTALL_LIBDIR=lib \
+    -DCMAKE_INSTALL_LIBDIR:STRING=lib \
     -DCMAKE_FIND_USE_PACKAGE_REGISTRY=OFF \
     -DCMAKE_DISABLE_FIND_PACKAGE_Git=ON \
     -DCMAKE_POSITION_INDEPENDENT_CODE=ON \
